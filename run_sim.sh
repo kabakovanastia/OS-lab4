@@ -1,0 +1,1 @@
+./build/sim /dev/ttys004

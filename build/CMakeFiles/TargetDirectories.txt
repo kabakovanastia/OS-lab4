@@ -1,0 +1,4 @@
+/Users/nastia/Desktop/dz/OS/lab4/build/CMakeFiles/main.dir
+/Users/nastia/Desktop/dz/OS/lab4/build/CMakeFiles/sim.dir
+/Users/nastia/Desktop/dz/OS/lab4/build/CMakeFiles/edit_cache.dir
+/Users/nastia/Desktop/dz/OS/lab4/build/CMakeFiles/rebuild_cache.dir
